@@ -1,0 +1,15 @@
+# abaikan semua, lalu izinkan file yang perlu saja
+/*
+!/.gitignore
+!/.streamlit/
+/.streamlit/*
+!/.streamlit/config.toml
+!/app.py
+!/tampilan.py
+!/requirements.txt
+!/model_segmentasi.joblib
+!/dataset_credit_bersih.xlsx
+!/FP_DATMIN.ipynb
+!/README.md
+!/PANDUAN_DEPLOY.md
+!/link_dashboard.txt
