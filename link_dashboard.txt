@@ -1,0 +1,2 @@
+Dashboard Streamlit - Segmentasi Nasabah Kartu Kredit
+https://segmentasi-kartu-kredit-wu64appqzgv2szfsreroq9m.streamlit.app
